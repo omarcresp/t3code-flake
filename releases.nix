@@ -14,15 +14,15 @@
   };
 
   nightly = {
-    version = "0.1.14-nightly.20261130.5508";
+    version = "0.1.14-nightly.20261201.5550";
     sources = {
       x86_64-linux = {
         file = "T3-Code-Nightly-x86_64.AppImage";
-        hash = "sha256-B0zw3cnRuZwmorjPRZANhXLnbwFwvWa/aJqigmzMTlA=";
+        hash = "sha256-9z1Ds03f1BBUdIGOjNhrOeb22zX4+/SrZvghcK5la2Q=";
       };
       aarch64-darwin = {
-        file = "T3-Code-0.1.14-nightly.20261130.5508-arm64.zip";
-        hash = "sha256-4b18owQj8ec+YGK/sgK0ucHuyVn7yx1Tl6YNWVWeehc=";
+        file = "T3-Code-0.1.14-nightly.20261201.5550-arm64.zip";
+        hash = "sha256-oxQOKcS1Jp3m/DcHxZFW9+9aVrXIhIGfut4CS13VuFc=";
       };
     };
   };
