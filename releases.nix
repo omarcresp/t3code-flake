@@ -1,14 +1,14 @@
 {
   stable = {
-    version = "0.1.14";
+    version = "0.1.15";
     sources = {
       x86_64-linux = {
         file = "T3-Code-x86_64.AppImage";
-        hash = "sha256-oTZI7w2SmMxrXVP0doEFdQ3AifSjinjqJ7+o5IreekU=";
+        hash = "sha256-rgdPSRFqAxLxQnS77RQONukf0ftNP/aHlZcP6cJzM6k=";
       };
       aarch64-darwin = {
-        file = "T3-Code-0.1.14-arm64.zip";
-        hash = "sha256-bsJd59i27R5eVbSblC8N7jSAPISPibgjs/8rC03Ryjw=";
+        file = "T3-Code-0.1.15-arm64.zip";
+        hash = "sha256-g7TmXrl0Rx1UZPQDMZ7ES3aOqklDzf13joyQuMHM6qk=";
       };
     };
   };
